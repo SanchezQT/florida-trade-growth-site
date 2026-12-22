@@ -5,10 +5,10 @@ export function Hero() {
     <section className="hero" id="top">
       <div className="wrap hero-grid">
         <div>
-          <p className="hero-kicker">Local SEO & AI-search visibility for Florida HVAC & plumbing</p>
+          <p className="hero-kicker">Local SEO & AI-search visibility for Florida home-service trades</p>
           <h1>Show Up First on Google and AI Answers Across Florida</h1>
           <p className="hero-copy">
-            Florida Trade Growth helps independent residential HVAC and plumbing shops get the
+            Florida Trade Growth helps independent residential HVAC, plumbing, roofing, and electrical shops get the
             homeowner call. We audit your live site, then fix the pages, schema, and local signals
             that decide who appears on Google, Maps, ChatGPT, Grok, and Google AI Overviews.
           </p>

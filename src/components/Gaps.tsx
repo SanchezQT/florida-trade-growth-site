@@ -1,7 +1,7 @@
 const gaps = [
   {
     title: 'Thin brochure sites',
-    body: 'A five-page site with Home, About, Services, Reviews, and Contact. There is no dedicated AC repair page, no water heater page, and no city page for the towns you actually serve. Google has little to rank, and a homeowner has little to trust.',
+    body: 'A five-page site with Home, About, Services, Reviews, and Contact. There is no dedicated AC repair, water heater, roof repair, or electrical panel page, and no city page for the towns you actually serve. Google has little to rank, and a homeowner has little to trust.',
   },
   {
     title: 'Missing LocalBusiness and FAQ schema',
@@ -9,7 +9,7 @@ const gaps = [
   },
   {
     title: 'Outdated or broken pages',
-    body: 'Old phone numbers, 404s, leftover “coming soon” pages, or a mobile layout that hides the call button. A homeowner with a broken AC or a leak will not wait around to figure it out.',
+    body: 'Old phone numbers, 404s, leftover “coming soon” pages, or a mobile layout that hides the call button. A homeowner with a broken AC, roof leak, or tripped panel will not wait around to figure it out.',
   },
   {
     title: 'No answers for AI assistants',
@@ -24,7 +24,7 @@ export function Gaps() {
         <p className="section-kicker">What we fix</p>
         <h2>Why great shops get overlooked</h2>
         <p className="section-lead">
-          Most independent Florida HVAC and plumbing companies do solid work. The website often
+          Most independent Florida HVAC, plumbing, roofing, and electrical companies do solid work. The website often
           does not show it. These are the gaps that keep a good shop off the first screen.
         </p>
         <div className="gap-grid">

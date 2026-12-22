@@ -1,7 +1,7 @@
 import { useMemo, useState, type FormEvent } from 'react'
 import { CONTACT_EMAIL, OWNER_NAME } from '../config.ts'
 
-type Trade = 'HVAC' | 'Plumbing' | 'Both'
+type Trade = 'HVAC' | 'Plumbing' | 'Roofing' | 'Electrical' | 'Multi-trade'
 
 type FormValues = {
   name: string
@@ -61,7 +61,7 @@ function validate(values: FormValues): FormErrors {
     errors.email = 'Enter a valid email address.'
   }
   if (!values.trade) {
-    errors.trade = 'Select HVAC, Plumbing, or Both.'
+    errors.trade = 'Select your primary trade.'
   }
 
   return errors
@@ -281,7 +281,7 @@ export function AuditForm() {
                 >
                   <legend className="trade-legend">Trade</legend>
                   <div className="trade-options">
-                    {(['HVAC', 'Plumbing', 'Both'] as const).map((trade) => (
+                    {(['HVAC', 'Plumbing', 'Roofing', 'Electrical', 'Multi-trade'] as const).map((trade) => (
                       <label className="trade-option" key={trade}>
                         <input
                           type="radio"

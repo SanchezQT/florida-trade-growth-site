@@ -5,7 +5,7 @@ const steps = [
   },
   {
     title: 'Fix the Foundation',
-    body: 'Service pages, city pages, schema, FAQs, and Google Business Profile alignment so the site matches how Florida homeowners actually search for AC repair, drain cleaning, water heaters, and emergency plumbing.',
+    body: 'Service pages, city pages, schema, FAQs, and Google Business Profile alignment so the site matches how Florida homeowners actually search for AC repair, drain cleaning, roof replacement, panel upgrades, and emergency home service.',
   },
   {
     title: 'Monthly Tracking & Growth',

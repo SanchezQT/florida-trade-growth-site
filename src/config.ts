@@ -12,4 +12,4 @@ export const CORE_CHECKOUT_URL = 'https://buy.stripe.com/3cI4gr9p6eJWgTRfyZ8ww03
 
 export const BUSINESS_NAME = 'Florida Trade Growth'
 export const OWNER_NAME = 'Derek Fiegelman'
-export const SERVICE_AREA = 'Independent HVAC & Plumbing Companies Across Florida'
+export const SERVICE_AREA = 'Independent HVAC, Plumbing, Roofing & Electrical Companies Across Florida'
