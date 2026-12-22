@@ -20,6 +20,10 @@ export function Hero() {
               See What&apos;s in the Audit
             </a>
           </div>
+          <p className="hero-offer">
+            Already know you want it fixed?{' '}
+            <a href="#pricing">$399 48-Hour Quick-Fix &rarr;</a>
+          </p>
           <p className="hero-meta">
             Run by {OWNER_NAME}. Remote service for independent shops in Tampa, Orlando,
             Jacksonville, and across Florida.
